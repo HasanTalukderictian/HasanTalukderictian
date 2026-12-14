@@ -1,19 +1,48 @@
-### Hi there 👋, I am Hasan Talukder
-#### Web Designer & Developer
+## Hi there 👋, I'm Hasan Talukder
 
-I'm Web designer and Developer who is passionate about making error 
-free websites with 100% client satisfaction. I have a passion for learning and sharing my knowledge with others as publicly as possible. I love to solve real-world problems. I am strategic, goal-oriented, and always work with an end goal in mind. Most of the time  I work with React JS and other technologies, I enjoy working with include ReactJs, Javascript, express js, Mongodb and others technologies.
+**Senior Software Engineer** · Full-Stack Developer (React & Laravel) · Dhaka, Bangladesh
 
-Skills: C / JAVA /JavaScript/ REACT  JS /XML/ HTML / CSS / BOOTSTRAP/ Tailwind /Express js/ SQL/ MySql/ MongoDb/ Android Studio/ MS WORD/ MS EXCEL / POWER POINT / Abode PhotoShop 
+I build scalable web applications that help businesses in Bangladesh automate their work and grow, from fast REST APIs to clean, responsive user interfaces.
 
-- 🔭 I’m currently working on this page. 
-- 🌱 I’m currently learning React-Router, Mongodb 
-- 👯 I’m looking to collaborate on github 
-- 💬 Ask me about Web-development 
+- 💼 Currently working as a **Senior Software Engineer** at **Akashbari Holidays**
+- 🌱 Currently learning **system design** and **cloud deployment**
+- 🤝 Open to collaborating on open-source and freelance projects
+- 💬 Ask me about **React, Laravel, REST APIs and full-stack development**
 
+---
 
-[<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/github.svg' alt='github' height='40'>](https://github.com/HasanTalukderictian)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg' alt='linkedin' height='40'>](https://www.linkedin.com/in/https://www.linkedin.com/in/hasan-talukder-403021258//)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/facebook.svg' alt='facebook' height='40'>](https://www.facebook.com/https://www.facebook.com/hasan.talukder.77312477)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/instagram.svg' alt='instagram' height='40'>](https://www.instagram.com/https://l.facebook.com/l.php?u=https%3A%2F%2Finstagram.com%2Fhasan___talukder%3Futm_source%3Dqr%26igshid%3DMzNlNGNkZWQ4Mg%253D%253D%26fbclid%3DIwAR0diQTWwKiHr5Rgy20To_MvKGK-vX7VQYq-xmDLg0cF1nB2d-DbGNYJIGo&h=AT3hIPhnhVkLN-tq9fSgsEygfhUvHBk4ZG_T-vnkEsx0vb2cMpfpXhtx9Bue7wRnSS_Xvk_O11It5Vlj2bhb25KVjJAnfmU0tty6UYtPcAXPrhPixo3zNvgM19enDT2epPJlKw/)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/youtube.svg' alt='YouTube' height='40'>](https://www.youtube.com/channel/https://www.youtube.com/@busycoder8650)  
+### 🛠️ Tech Stack
 
-<a href='https://archiveprogram.github.com/'><img src='https://raw.githubusercontent.com/acervenky/animated-github-badges/master/assets/acbadge.gif' width='40' height='40'></a> <a href='https://docs.github.com/en/developers'><img src='https://raw.githubusercontent.com/acervenky/animated-github-badges/master/assets/devbadge.gif' width='40' height='40'></a> <a href='https://github.com/pricing'><img src='https://raw.githubusercontent.com/acervenky/animated-github-badges/master/assets/pro.gif' width='40' height='40'></a> <a href='https://stars.github.com/'><img src='https://raw.githubusercontent.com/acervenky/animated-github-badges/master/assets/starbadge.gif' width='35' height='35'></a> 
+**Frontend:** React · JavaScript (ES6+) · HTML · CSS · Bootstrap · Tailwind CSS  
+**Backend:** Laravel (PHP) · Node.js · Express.js · REST API  
+**Database:** MySQL · MariaDB · MongoDB  
+**Tools:** Git · GitHub · Linux · Postman · VS Code
 
+[![Skills](https://skillicons.dev/icons?i=react,js,html,css,bootstrap,tailwind,laravel,php,nodejs,express,mysql,mongodb,git,linux,vscode)](https://skillicons.dev)
 
+---
+
+### 🚀 Featured Projects
+
+| Project | Description | Tech |
+|---|---|---|
+| **Akashbari Hotels & Resorts** | Full-stack hospitality platform with a public site, admin panel and REST API | React, Laravel, MySQL |
+| **Visa Management CRM** | CRM for Akashbari's First World & Asian visa teams to manage clients and applications | Laravel, MySQL |
+| **Rupkotha Tours** | Travel agency website, developed and deployed to production | React, Laravel |
+| **Railway Ticket Booking Extension** | Chrome extension that automates repetitive steps in Bangladesh Railway ticket booking | JavaScript |
+| **Online MCQ Exam** | Online exam platform with timed multiple-choice tests | React, Node.js |
+
+---
+
+### 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=HasanTalukderictian&show_icons=true&hide_border=true)
+
+---
+
+### 📫 Connect with me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/js-hasan-talukder/)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@busycoder8650)
+[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/hasan.talukder.77312477)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/hasan___talukder/)
